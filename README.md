@@ -62,4 +62,4 @@ Criei um banco PostgreSQL chamado `taskflow` e configurei as credenciais em `bac
 
 ## 👤 Autor
 
-**João** — [[LinkedIn](https://linkedin.com/in/seu-perfil](https://www.linkedin.com/in/joais-melo-2701633ab)) | [GitHub](https://github.com/joaisdev)
+**Joais** — [[LinkedIn](https://linkedin.com/in/seu-perfil](https://www.linkedin.com/in/joais-melo-2701633ab)) | [GitHub](https://github.com/joaisdev)
